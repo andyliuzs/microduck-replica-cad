@@ -1,13 +1,15 @@
 # Microduck 复刻 · SolidWorks 三维图纸与装配说明书
 
-> **可编辑的 SolidWorks 源文件**（不是 STL），外加一份 21 页的装配安装说明书。**两个版本**：
+> **可编辑的 SolidWorks 源文件**，配套 24 页安装指导书和飞特版离线三维装配网页。**两个版本**：
 > **v2.2 飞特 HD-1910 版**（2026-10-20，散热孔 + 上腿间隙 + BOM 更新）和 **v1.1 原版 XL330 版**（2026-09-15，踝 / 小腿 / 脚同步改了）。
 > 配套主仓：[**fanhao375/microduck-replica**](https://github.com/fanhao375/microduck-replica) —— 整机复刻、电路板与逆向分析都在那边。
 
 > **模型与打印文件统一在本仓库维护（2026-09-28）。** 主仓已移除旧上游 STL 下载副本。请先选择飞特或 XL330 版本，再核对具体附件；两款舵机的配合件不能混用。
 
 > 📦 **压缩包在 [Releases 页](../../releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
-> 🖨️ **飞特 HD-1910 · 2026-12-13**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
+> **装配资料**　[下载 24 页安装指导书（PDF）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载图解源表（Excel）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx) · [飞特版三维装配（离线 HTML）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)
+>
+> 🖨️ **飞特 HD-1910 · 2026-12-15**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-15.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
 
 > 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，共 8 集，已更新 6 集 → [分集目录](#装配视频教程)
 
@@ -30,7 +32,7 @@
 | **舵机** | Dynamixel XL330-M288 | 飞特 HD-1910-C001 |
 | **文件** | 57 个 SolidWorks，无后缀 | 77 个 SolidWorks + 13 个 STEP，`-FT` 后缀 |
 | **差别** | — | **舵盘凸出**，8 个配合件改了（[改了什么](#飞特-hd-1910-版改了什么)） |
-| **打印** | 从 [v1.1 SolidWorks 源文件](https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1) 按零件导出 STL 后切片，本仓暂无该版整套打印工程 | [12-13 版 3MF](打印/) · [5 盘预览及耗材](#打印) |
+| **打印** | 从 [v1.1 SolidWorks 源文件](https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1) 按零件导出 STL 后切片，本仓暂无该版整套打印工程 | [12-15 版 3MF](打印/) · [5 盘预览及耗材](#打印) |
 | **实物** | — | 已装出（上图） |
 | **下载** | [`SolidWorks-XL330-v1.1.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v1.1/SolidWorks-XL330-v1.1.zip) 333 MB | [`SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip) 418 MB（v2.2 · 散热孔 + 上腿间隙） |
 
@@ -74,14 +76,14 @@
 
 ### 飞特 HD-1910 打印资料
 
-**打印工程已于 2026-12-13 更新**，第 4 盘的右壳已预留 HUB 拨动开关口。可先看[开关安装位置](#hub-电源开关安装)，再按[五盘预览](#打印)选件。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
+**打印工程已于 2026-12-15 更新**，第 4 盘的右壳已预留 HUB 拨动开关口。可先看[开关安装位置](#hub-电源开关安装)，再按[五盘预览](#打印)选件。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
 
 | 资料 | 下载与使用 |
 |---|---|
-| **3MF 打印工程** | [下载 2026-12-13 飞特版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
+| **3MF 打印工程** | [下载 2026-12-15 飞特版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-15.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
 | **SolidWorks 源文件** | [下载 `SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip)：77 个 SolidWorks 文件 |
 | **改动件 STEP** | [下载 `STEP-changed-parts-FT-2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/STEP-changed-parts-FT-2026-10-20.zip)：13 个改动件，不用 SolidWorks 也能开 |
-| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要本页所示的 12-13 版时，请下载上方仓库内的 3MF。 |
+| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要本页所示的 12-15 版时，请下载上方仓库内的 3MF。 |
 
 ### Dynamixel XL330 打印资料
 
@@ -100,7 +102,8 @@
 | 要什么 | 在哪 |
 |---|---|
 | **飞特版装配采购清单**（机械行者Robo整理，**2026-11-02，33 项打印件 + 23 项外购件**） | **[在线预览](BOM/README.md)** · **[下载 Excel](BOM/装配BOM-机械行者Robo-2026-11-02-带采购链接.xlsx)**；XL330 的舵机及配套电控需另行核对，同版清单也在[主仓库](https://github.com/fanhao375/microduck-replica/tree/master/BOM)提供 |
-| **装配安装说明书**（21 页 PDF） | [`安装说明书/microduck装配安装说明书.pdf`](安装说明书/microduck装配安装说明书.pdf) |
+| **安装指导书**（2026-12-14） | [下载 PDF（24 页）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载 Excel（19 组装配图解）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx)。PDF 第 20 页介绍 J5 接线，第 21 页标出 5 V 风扇焊点。 |
+| **飞特 HD-1910 三维装配**（平脚版） | [下载离线网页](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)。将文件保存为 `.html`，用 Edge 或 Chrome 打开。可逐件查看 72 个零件，切换原版和双纵筋上壳。 |
 | 📺 **装配视频教程**（共 8 集，已更新 6 集） | [B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)，[分集目录](#装配视频教程)见下文 |
 | **组件图 / 爆炸图**（23 张） | [`组件图/`](组件图/) |
 
@@ -129,7 +132,7 @@
 
 **多出来的**：`HD-1910-c001-dan / -shuang`（单盘 / 双盘舵机模型）、`舵机比较.SLDASM`（两款舵机并排对比）、`飞特电机资料1/`（飞特给的 STEP / DWG / 规格图）。
 
-⚠️ 装配说明书 PDF 和组件图**还是 v1.0 的**，装配顺序和步骤不变，只是舵机换了。
+组件图沿用 v1.0 版。装配时请对照[新版安装指导书](安装说明书/microduck装配安装说明书.pdf)，按所用舵机型号核对配合件。
 
 ---
 
@@ -239,9 +242,9 @@
 
 ## 打印
 
-**[下载飞特 HD-1910 版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1)**　·　2026-12-13　·　机械行者Robo
+**[下载飞特 HD-1910 版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-15.3mf?raw=1)**　·　2026-12-15　·　机械行者Robo
 
-用 Bambu Studio 打开工程，按下图选择要打印的盘。工程预设为 **Bambu Lab P1S、0.4 mm 喷嘴、0.2 mm 层高**。切片前先切换到自己的打印机和喷嘴，再逐盘核对耗材。
+用 Bambu Studio 打开工程，按下图选择要打印的盘。工程预设为 **Bambu Lab P2S、0.4 mm 喷嘴、0.2 mm 层高**。切片前先切换到自己的打印机和喷嘴，再逐盘核对耗材。
 
 ### 五盘摆盘与耗材
 
