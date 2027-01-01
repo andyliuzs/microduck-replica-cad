@@ -6,12 +6,12 @@
 
 > **模型与打印文件统一在本仓库维护（2026-09-28）。** 主仓已移除旧上游 STL 下载副本。请先选择飞特或 XL330 版本，再核对具体附件；两款舵机的配合件不能混用。
 
-> 📦 **压缩包在 [Releases 页](../../releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
+> 📦 **压缩包在 [Releases 页](https://github.com/fanhao375/microduck-replica-cad/releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
 > **装配资料**　[下载 24 页安装指导书（PDF）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载图解源表（Excel）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx) · [飞特版三维装配（离线 HTML）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)
 >
-> 🖨️ **飞特 HD-1910 · V3 · 2026-12-29**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2026-12-29.3mf?raw=1) · [查看 6 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
+> 🖨️ **飞特 HD-1910 · V3 · 2027-01-01**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2027-01-01.3mf?raw=1) · [快拆轮滑](#快拆轮滑) · [带补光灯的脸板](#带补光灯的脸板) · [六盘摆盘与耗材](#六盘摆盘与耗材) · [HUB 开关实拍](#hub-电源开关安装)
 
-> 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，共 8 集，已更新 6 集 → [分集目录](#装配视频教程)
+> 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，已更新至第 12 集 → [分集目录](#装配视频教程)
 
 <div align="center">
   <img src="assets/飞特版装机-正面.jpg" alt="飞特 HD-1910 版装机实物" width="360">
@@ -76,14 +76,14 @@
 
 ### 飞特 HD-1910 打印资料
 
-**2026-12-29 更新飞特版 V3 打印工程，新增补光灯脸板模型。** 带灯脸板和镜头座放在[第 6 盘](#打印)。第 4 盘右壳保留 HUB 拨动开关口，见[开关安装位置](#hub-电源开关安装)。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
+**2027-01-01 更新飞特版 V3 打印工程。** 第 2 盘换成 [V2 卡扣式快拆轮滑支架](#快拆轮滑)，第 6 盘沿用[带补光灯的脸板和镜头座](#带补光灯的脸板)，本次补充了灯板背面固定和正面透镜的安装实拍。第 4 盘右壳保留 [HUB 拨动开关口](#hub-电源开关安装)。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
 
 | 资料 | 下载与使用 |
 |---|---|
-| **3MF 打印工程** | [下载飞特版 V3 3MF（2026-12-29）](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2026-12-29.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
+| **3MF 打印工程** | [下载飞特版 V3 3MF（2027-01-01）](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2027-01-01.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
 | **SolidWorks 源文件** | [下载 `SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip)：77 个 SolidWorks 文件 |
 | **改动件 STEP** | [下载 `STEP-changed-parts-FT-2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/STEP-changed-parts-FT-2026-10-20.zip)：13 个改动件，不用 SolidWorks 也能开 |
-| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要带补光灯脸板的 V3 版时，请下载上方仓库内的 3MF。 |
+| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要快拆轮滑和带灯脸板时，请下载上方仓库内的 3MF。 |
 
 ### Dynamixel XL330 打印资料
 
@@ -101,10 +101,10 @@
 
 | 要什么 | 在哪 |
 |---|---|
-| **飞特版装配采购清单**（机械行者Robo整理，**2026-11-02，33 项打印件 + 23 项外购件**） | **[在线预览](BOM/README.md)** · **[下载 Excel](BOM/装配BOM-机械行者Robo-2026-11-02-带采购链接.xlsx)**；XL330 的舵机及配套电控需另行核对，同版清单也在[主仓库](https://github.com/fanhao375/microduck-replica/tree/master/BOM)提供 |
+| **飞特版装配采购清单**（机械行者Robo整理，**2026-12-28 修订，33 项打印件 + 23 项外购件**） | **[在线预览](BOM/README.md)** · **[下载 Excel](BOM/装配BOM-机械行者Robo-2026-11-02-带采购链接.xlsx)**；XL330 的舵机及配套电控需另行核对，同版清单也在[主仓库](https://github.com/fanhao375/microduck-replica/tree/master/BOM)提供 |
 | **安装指导书**（2026-12-14） | [下载 PDF（24 页）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载 Excel（19 组装配图解）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx)。PDF 第 20 页介绍 J5 接线，第 21 页标出 5 V 风扇焊点。 |
 | **飞特 HD-1910 三维装配**（平脚版） | [下载离线网页](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)。将文件保存为 `.html`，用 Edge 或 Chrome 打开。可逐件查看 72 个零件，切换原版和双纵筋上壳。 |
-| 📺 **装配视频教程**（共 8 集，已更新 6 集） | [B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)，[分集目录](#装配视频教程)见下文 |
+| 📺 **装配视频教程**（已更新至第 12 集） | [B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)，[分集目录](#装配视频教程)见下文 |
 | **组件图 / 爆炸图**（23 张） | [`组件图/`](组件图/) |
 
 > **为什么源文件放 Releases 不放 git**：SolidWorks 是二进制格式，git 存它既不能 diff 也不能合并，
@@ -164,7 +164,7 @@
 
 ## 飞特 打印工程 2026-11-19 更新
 
-需要轮滑件时，可下载 [11-19 版轮滑工程](https://github.com/fanhao375/microduck-replica-cad/blob/5474cbc9c79a51fc5cac08385688031b99819f09/打印/microduck-飞特版-BambuStudio2026-11-19.3mf?raw=1)。该版包含 2 个左右通用的滑轮支架和 4 个 TPU 合体轮胎，见[当时的排盘预览](https://github.com/fanhao375/microduck-replica-cad/tree/5474cbc9c79a51fc5cac08385688031b99819f09/打印)。
+[11-19 版轮滑工程](https://github.com/fanhao375/microduck-replica-cad/blob/5474cbc9c79a51fc5cac08385688031b99819f09/打印/microduck-飞特版-BambuStudio2026-11-19.3mf?raw=1)保留作历史参考，包含 2 个左右通用的滑轮支架和 4 个 TPU 合体轮胎，见[当时的排盘预览](https://github.com/fanhao375/microduck-replica-cad/tree/5474cbc9c79a51fc5cac08385688031b99819f09/打印)。打印[快拆轮滑](#快拆轮滑)请用[新版 V3 工程](#打印)。
 
 ---
 
@@ -211,11 +211,11 @@
 
 ## 装配 BOM
 
-**飞特版 · 机械行者Robo整理 · 2026-11-02：33 项打印件、23 项外购件。** 清单按飞特舵机方案整理，XL330 的舵机及配套电控需另行核对。
+**飞特 HD-1910 · 机械行者Robo 整理 · 2026-12-28 修订**。33 项打印件、23 项外购件。XL330 版的舵机及配套电控请另行核对。
 
 **[在线预览最新版清单](BOM/README.md)** · **[下载完整 Excel](BOM/装配BOM-机械行者Robo-2026-11-02-带采购链接.xlsx)** · [主仓库同版清单](https://github.com/fanhao375/microduck-replica/tree/master/BOM)
 
-清单合计 **2711.75 元**，含手柄。HUB 和结构金属件的类别、数量仍按原表留空。
+清单合计 **2711.75 元**，含手柄。调试线选 **AMP2.0 转 5264 同向**。轮滑版左右脚合计 4 个轮子，每轮 2 个 6×12×3 mm 轴承，共 **8 个**。HUB 和结构金属件的类别、数量按原表留空。
 
 打印与选购前请同时核对：
 
@@ -230,9 +230,9 @@
 
 > 🦆 **人人都可以拥有属于自己的 MicroDuck！**
 
-**💰 项目成本**：硬件成本约为 **2900 多元**。15 个舵机、HAT 板和 IMU 板可以通过 [GitHub 项目](https://github.com/fanhao375/microduck-replica) 参与拼团，也可以根据需求在嘉立创、淘宝等平台自行购买。
+**项目成本**按[配套采购清单](BOM/README.md)中的配置估算，实际支出会随渠道、选件和打印方式变化。可以在嘉立创、淘宝等平台自行采购。
 
-安装教程已经开始在 B 站更新（[装配视频教程](#装配视频教程)），后续还会陆续开源调试教程，帮助大家更方便地完成 MicroDuck 的组装与调试。
+[12 集装配视频](#装配视频教程)从辨认零件讲到舵机标定和烧卡。烧录时请按[主板型号](https://github.com/fanhao375/microduck-replica#按主板下载镜像)下载镜像。
 
 **🤖 为什么要开源？** 希望让更多人能以更低的成本接触和学习具身智能、机器人控制与强化学习，动手实践、从零探索。如果这个项目对你有帮助，点个赞就是对我们最大的支持 ❤️，也欢迎点个 Star ⭐！
 
@@ -243,20 +243,45 @@
 
 ## 打印
 
-**[下载飞特 HD-1910 版 V3 打印工程（3MF）](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2026-12-29.3mf?raw=1)**　·　2026-12-29　·　机械行者Robo
+**[下载飞特 HD-1910 版 V3 打印工程（3MF）](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2027-01-01.3mf?raw=1)**　·　2027-01-01　·　机械行者Robo
 
 用 Bambu Studio 打开工程，按下图选择要打印的盘。工程预设为 **Bambu Lab P2S、0.4 mm 喷嘴、0.2 mm 层高**。切片前先切换到自己的打印机和喷嘴，再逐盘核对耗材。
 
+### 快拆轮滑
+
+**已有轮胎和轴承，只想换支架？** 在第 2 盘选中两个 `轮滑支架_V2卡扣版.stl`，每只脚用一个。首次装轮滑还要打印第 5 盘的 **4 个 TPU 95A 合体轮胎**，另备 [6×12×3 mm 轴承](BOM/README.md#二外购件23-项)，每轮 2 个，共 **8 个**。
+
+将脚部对准安装槽，检查固定孔是否对齐，再轻压到卡扣扣住。装好后轻拉确认支架锁紧，检查四个轮子能否自由转动。拆卸时先松开卡扣，再取下支架，避免硬掰卡扣根部。
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="打印/轮滑.png"><img src="打印/轮滑.png" alt="两个快拆轮滑支架，标出固定孔位和脚部安装槽" width="390"></a><br><sub>支架俯视 · 固定孔位和脚部安装槽</sub></td>
+<td align="center" width="50%"><a href="打印/轮滑安装.png"><img src="打印/轮滑安装.png" alt="MicroDuck 安装快拆轮滑后的直立和分腿站姿" width="390"></a><br><sub>装机效果 · 直立和分腿站姿</sub></td>
+</tr>
+</table>
+
+### 带补光灯的脸板
+
+**只加装补光灯，可单独打印第 6 盘**「带补光灯面部模型」，内含脸板 V2 和镜头座 V1。另备补光灯板、连接线和透镜。已打印 2026-12-29 版第 6 盘的用户可继续使用原件。
+
+正对机器鸭时，补光灯位于黄色镜头圈的左上方。先将透镜放入圆形灯孔，再从脸板背面将灯珠对准透镜中心。对齐灯板的两个安装孔，用螺钉固定。合壳前检查连接线，避开镜头孔和螺丝柱。
+
+<table>
+<tr>
+<td align="center" width="40%"><a href="打印/灯板安装.png"><img src="打印/灯板安装.png" alt="补光灯点亮效果及灯板、连接线和透镜" width="320"></a><br><sub>补光灯板、连接线和透镜</sub></td>
+<td align="center" width="30%"><a href="打印/灯板脸.jpg"><img src="打印/灯板脸.jpg" alt="脸板背面实拍，灯板通过两颗螺钉固定，接头朝向壳内" width="224"></a><br><sub>背面 · 灯板固定和走线</sub></td>
+<td align="center" width="30%"><a href="打印/灯板脸2.jpg"><img src="打印/灯板脸2.jpg" alt="脸板正面实拍，补光灯透镜安装在黄色镜头圈旁" width="224"></a><br><sub>正面 · 透镜与镜头圈位置</sub></td>
+</tr>
+</table>
+
 ### 六盘摆盘与耗材
 
-**V3 新增第 6 盘「带补光灯面部模型」**，包含补光灯脸板 V2 和镜头座 V1，预设为灰色 PETG。已有旧版打印件、只想加装补光灯的用户，可单独打印第 6 盘。灯板、连接线和透镜需要另备。
-
-轮滑支架在 **第 2 盘**，带开关口的右壳在 **第 4 盘**，柔性脚底和轮胎在 **第 5 盘**。以下预览取自 V3 工程，点击图片可放大。
+以下预览取自 2027-01-01 版 3MF，点击图片可放大。第 4 盘的右壳带 [HUB 开关口](#hub-电源开关安装)。
 
 <table>
 <tr>
 <td colspan="2" align="center"><b>第 1 盘 · 灰色 PETG</b><br><a href="打印/盘1.png"><img src="打印/盘1.png" alt="第 1 盘，灰色 PETG，腿部、髋关节电机固定件、电源支架等" width="238"></a><br><sub>腿部、髋关节电机固定件、电源支架等</sub></td>
-<td colspan="2" align="center"><b>第 2 盘 · 橙色 PLA</b><br><a href="打印/盘2.png"><img src="打印/盘2.png" alt="第 2 盘，橙色 PLA，头部下壳、下巴、左右脚踝、2 个滑轮支架" width="238"></a><br><sub>头部下壳、下巴、左右脚踝、2 个滑轮支架</sub></td>
+<td colspan="2" align="center"><b>第 2 盘 · 橙色 PLA</b><br><a href="打印/盘2.png"><img src="打印/盘2.png" alt="第 2 盘，橙色 PLA，头部下壳、下巴、左右脚踝和两个 V2 快拆轮滑支架" width="238"></a><br><sub>头部下壳、下巴、左右脚踝、2 个快拆轮滑支架</sub></td>
 <td colspan="2" align="center"><b>第 3 盘 · 黄色 PLA</b><br><a href="打印/盘3.png"><img src="打印/盘3.png" alt="第 3 盘，黄色 PLA，左右脚、眼睛、软嘴顶部和软下巴" width="238"></a><br><sub>左右脚、眼睛、软嘴顶部和软下巴</sub></td>
 </tr>
 <tr>
@@ -267,7 +292,7 @@
 </table>
 
 - **嘴部用料**　第 3 盘在工程中设为 PLA。[装配 BOM](BOM/README.md) 建议软嘴顶部和软下巴使用 TPU。需要柔软效果时，把这两件移到单独的 TPU 盘切片，脚和眼睛仍用 PLA。
-- **轮滑配件**　第 2 盘含 2 个左右通用的滑轮支架，使用橙色 PLA；第 5 盘含 4 个合体轮胎，使用 TPU 95A。按需选打。
+- **按需选打**　[快拆轮滑](#快拆轮滑)选第 2 盘的支架和第 5 盘的轮胎，[带补光灯的脸板](#带补光灯的脸板)选第 6 盘。
 
 [HUB 开关实拍](#hub-电源开关安装) · [装配清单](BOM/README.md) · [耗材和紧固件采购](https://github.com/fanhao375/microduck-replica/blob/master/docs/机械采购清单.md)
 
@@ -308,7 +333,7 @@
 
 ## 装配视频教程
 
-**[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)** —— 机械行者Robo 录的，从零件清单讲起，一集装一个部件。视频是先把腿、躯干、颈、头各自装成组件，跟上面按编号的整机顺序不完全一样，两边对照着看。共 8 集，截至 2026-10-12 已更新 6 集：
+**[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)** · 机械行者Robo 录的，从零件清单讲起，一集装一个部件。视频是先把腿、躯干、颈、头各自装成组件，跟上面按编号的整机顺序不完全一样，两边对照着看。截至 2026-12-13 已更新至第 12 集。
 
 | 集 | 内容 | 时长 |
 |---|---|---|
@@ -318,6 +343,12 @@
 | [第 4 集](https://www.bilibili.com/video/BV1Kwpg6wE9G/) | 躯干组件安装 | 2:29 |
 | [第 5 集](https://www.bilibili.com/video/BV1EEpg6nEkD/) | 颈部安装 | 0:40 |
 | [第 6 集](https://www.bilibili.com/video/BV1aKpE6hEzj/) | 头部安装 | 5:50 |
+| [第 7 集](https://www.bilibili.com/video/BV1qpCyz7E2p/) | 组件安装 | 2:55 |
+| [第 8 集](https://www.bilibili.com/video/BV167CyzDEyK/) | 整机安装 | 2:32 |
+| [第 9 集](https://www.bilibili.com/video/BV13BkSzUEjB/) | 头部接线安装 | 4:06 |
+| [第 10 集](https://www.bilibili.com/video/BV1YZWg62Eq8/) | 躯干接线 | 0:59 |
+| [第 11 集](https://www.bilibili.com/video/BV1Eih46HE8C/) | 舵机 ID 配置与零点标定 | 3:33 |
+| [第 12 集](https://www.bilibili.com/video/BV1hHxe6jE16/) | 镜像烧录 | 7:42 |
 
 ---
 
@@ -424,4 +455,4 @@ STL 网格重建为可编辑的 SolidWorks 参数模型。上游 3D 模型许可
 - 文档文字部分同样按 CC BY-NC-SA 4.0 发布
 - Microduck 是 Pollen Robotics 的商业产品，本仓库不提供任何官方支持
 
-**发现问题**请开 [issue](../../issues)，或到上面两个账号留言。
+**发现问题**请开 [issue](https://github.com/fanhao375/microduck-replica-cad/issues)，或到上面两个账号留言。
